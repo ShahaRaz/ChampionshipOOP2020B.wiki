@@ -34,5 +34,5 @@ Extra time to penalties (Soccer)
 
 Change match results: 
 
-![](https://github.com/ShahaRaz/ChampionshipOOP2020B/blob/master/Previews/MVC_OOP_nameAlreadyExists.gif)
+![](https://github.com/ShahaRaz/ChampionshipOOP2020B/blob/master/Previews/MVC_OOP_reEnter%20the%20match%20result.gif)
 
